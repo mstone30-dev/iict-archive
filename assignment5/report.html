@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment 5 - KBO 구단별 관중 시각화 | 박민석의 과제 아카이브</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../report.css">
+</head>
+<body class="report">
+  <a class="back-link" href="../">← 과제 아카이브로</a>
+  <h1 id="assignment-5---kbo-구단별-관중-시각화">Assignment 5 - KBO 구단별
+관중 시각화</h1>
+<p><a href="./">▶ 작품 실행하기</a>  |  <a
+href="https://github.com/mstone30-dev/iict-archive/tree/main/assignment5">코드
+보기</a></p>
+<p><img src="screenshot1.png" alt="기본 화면 (2025년)" /></p>
+<h2 id="데이터-설명">데이터 설명</h2>
+<p>KBO 공식 홈페이지 '역대 관중 현황'에서 조회할 수 있는 최근
+10개년(2016~2025년) 구단별 정규시즌 홈 관중 수 데이터를 활용했다.</p>
+<p>원본 표에서 괄호 안의 평균 관중과 역대 누적 합계 행을 빼고 csv 파일로
+만든 뒤, json 파일(<code>data/kboCrowd.json</code>)로 변환해 사용했다.
+2026년은 총관중 집계가 끝나지 않아 2016년부터 2025년까지만 사용했다.</p>
+<h2 id="과제-설명">과제 설명</h2>
+<p>관중 수는 구단끼리 비교하기 쉬운 막대그래프로 표현했다. 막대 색은 각
+구단의 고유색과 최대한 비슷하게 맞추고, 막대 아래에 구단 로고를
+배치했다.</p>
+<table>
+<thead>
+<tr class="header">
+<th>입력</th>
+<th>동작</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>L</code> / <code>R</code> 키</td>
+<td>이전 연도 / 다음 연도 차트로 이동. 막대가 프레임당 10픽셀씩 일정한
+속도로 오르내리는 애니메이션</td>
+</tr>
+<tr class="even">
+<td><code>W</code> 키</td>
+<td>그해 한국시리즈 우승팀 막대 위에 왕관을 표시하고, 나머지 구단은
+흐리게 표시</td>
+</tr>
+</tbody>
+</table>
+<p><img src="screenshot2.png" alt="W 키를 누른 화면" /> <img
+src="screenshot3.png" alt="L 키로 이동한 화면 (2024년)" /></p>
+
+</body>
+</html>
