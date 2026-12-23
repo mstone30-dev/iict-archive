@@ -1,6 +1,6 @@
 # Assignment 1 - 220동 햇볕도서관
 
-[▶ 작품 실행하기](./) &nbsp;|&nbsp; [코드 보기](https://github.com/mstone30-dev/iict-archive/tree/main/assignment1)
+[▶ 작품 실행하기](https://mstone30-dev.github.io/iict-archive/assignment1/)
 
 ## 원본 사진과 스케치
 

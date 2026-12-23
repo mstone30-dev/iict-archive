@@ -1,6 +1,6 @@
 # Assignment 6 - What If It Existed? 교수님의 미래를 바꿔라
 
-[▶ 작품 실행하기](./) &nbsp;|&nbsp; [코드 보기](https://github.com/mstone30-dev/iict-archive/tree/main/assignment6)
+[▶ 작품 실행하기](https://mstone30-dev.github.io/iict-archive/assignment6/)
 
 ![시작 화면](screenshot1.png)
 

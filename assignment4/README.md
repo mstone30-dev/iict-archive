@@ -1,6 +1,6 @@
 # Assignment 4 - Idea Market: LAST RECORD
 
-[슬라이드 PDF 보기](idea_market.pdf)
+[슬라이드 PDF 보기](https://mstone30-dev.github.io/iict-archive/assignment4/idea_market.pdf)
 
 > 빙하기가 닥친 지구에 남은 당신, 마지막 인류의 흔적을 무엇으로 남기겠습니까?
 

@@ -1,6 +1,6 @@
 # Assignment 3 - 연금술 실험실
 
-[▶ 작품 실행하기](./) &nbsp;|&nbsp; [코드 보기](https://github.com/mstone30-dev/iict-archive/tree/main/assignment3)
+[▶ 작품 실행하기](https://mstone30-dev.github.io/iict-archive/assignment3/)
 
 ## 과제 설명
 

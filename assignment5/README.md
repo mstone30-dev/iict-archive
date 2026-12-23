@@ -1,6 +1,6 @@
 # Assignment 5 - KBO 구단별 관중 시각화
 
-[▶ 작품 실행하기](./) &nbsp;|&nbsp; [코드 보기](https://github.com/mstone30-dev/iict-archive/tree/main/assignment5)
+[▶ 작품 실행하기](https://mstone30-dev.github.io/iict-archive/assignment5/)
 
 ![기본 화면 (2025년)](screenshot1.png)
 

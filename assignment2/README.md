@@ -1,6 +1,6 @@
 # Assignment 2 - 운명의 페널티킥
 
-[▶ 작품 실행하기](./) &nbsp;|&nbsp; [코드 보기](https://github.com/mstone30-dev/iict-archive/tree/main/assignment2)
+[▶ 작품 실행하기](https://mstone30-dev.github.io/iict-archive/assignment2/)
 
 ![킥 전 화면](screenshot1.png)
 ![클릭 후 화면](screenshot2.png)
